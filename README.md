@@ -1,37 +1,66 @@
-# TOPUPKU
+# 🎮 TOPUPKU
 
-<p align="left">
+<div align="center">
+
+# ⏸️ DEVELOPMENT PAUSED
+
+### TEMPORARILY ON HIATUS
+
+**Current Status: Development on Hold**
+
+TOPUPKU has reached its current development milestone. Active development is temporarily paused while the developer prioritizes professional stability and long-term career opportunities.
+
+The source code, technical documentation, and existing implementation progress are preserved in this repository.
+
+**Development may resume when sufficient time, resources, and circumstances allow.**
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Development%20Paused-orange?style=for-the-badge&logo=pause-circle" />
+  <img src="https://img.shields.io/badge/Project-Personal%20Development-blue?style=for-the-badge" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Next.js-16-black?logo=next.js" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript" />
   <img src="https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?logo=supabase" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss" />
-  <img src="https://img.shields.io/badge/Payment-Midtrans_Sandbox-0070BA" />
-  <img src="https://img.shields.io/badge/Game_Top--Up-Digiflazz_Planned-blue" />
-  <img src="https://img.shields.io/badge/Status-Development_Hiatus-orange" />
+  <img src="https://img.shields.io/badge/Payment-Midtrans%20Sandbox-0070BA" />
+  <img src="https://img.shields.io/badge/Fulfillment-Digiflazz%20Planned-blue" />
 </p>
 
 **A Game Top-Up Web Application — Full-Stack Development & Business Concept Project**
 
-TOPUPKU is a personal full-stack web development project that simulates an online game top-up platform. It explores modern web technologies, user experience design, authentication, transaction management, database integration, and payment gateway integration.
+TOPUPKU is a personal full-stack web development project that simulates an online game top-up platform. It explores modern web application development, user experience design, authentication, transaction management, database integration, and payment gateway architecture.
 
 ---
 
-## Project Status
+## 📌 Project Status
 
-**Development Status: Temporarily Paused (Development Hiatus)**
+| Item | Details |
+|---|---|
+| Project | TOPUPKU |
+| Project Type | Personal Full-Stack Development Project |
+| Development Status | Temporarily Paused |
+| Current Stage | Existing Implementation & Technical Planning |
+| Payment Environment | Midtrans Sandbox |
+| Game Fulfillment | Digiflazz — Planned |
+| Commercial Availability | Not Operating |
+| Status Update | December 2026 |
 
-As of November 22, 2026, active development of TOPUPKU is temporarily paused.
+### Why Development Is Paused
 
-The project has reached its current development milestone. Further development is being deferred because continuing the project requires time, resources, and a level of focus that are not currently available.
+Active development is temporarily on hold.
 
-The developer is prioritizing securing stable and sustainable employment in Jakarta, with a preference for long-term opportunities and employment contracts that offer clear continuation prospects rather than uncertain short-term engagements.
+The current project has reached a development milestone covering its core application interfaces, authentication implementation, order management, database integration, and initial payment gateway integration.
 
-TOPUPKU remains a personal software development and business concept initiative. Development may resume when professional circumstances, time, and available resources allow.
+Further development requires additional time, resources, integration testing, and preparation for production readiness.
 
-The existing source code and documentation are preserved in this repository.
+The developer is currently prioritizing stable and sustainable professional employment before resuming substantial development activities.
 
-**Current priority: Career stability and sustainable employment.**
+This is a planned development hiatus, not a declaration that the project has been completed or commercially launched.
 
 ### Important Notice
 
@@ -41,12 +70,12 @@ TOPUPKU is not currently operating as a commercial service.
 - Midtrans is configured for Sandbox development.
 - Automated game credit delivery is not implemented.
 - Digiflazz API integration is planned but has not started.
-- External payment and email integrations have not completed full production verification.
-- The proposed real-time payment and game fulfillment architecture is documentation and future planning, not an operational feature.
+- External payment and email integrations have not completed all production verification.
+- The proposed real-time payment and game fulfillment architecture is for future development, not an operational feature.
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
 - [Overview](#overview)
 - [Business Concept](#business-concept)
@@ -87,6 +116,8 @@ The project focuses on:
 - Responsive user interface development.
 - Future payment gateway and automated game fulfillment architecture.
 
+The project serves as both a technical learning initiative and a practical exploration of digital commerce workflows.
+
 ---
 
 ## Business Concept
@@ -114,7 +145,7 @@ The proposed platform provides a centralized interface where users can browse ga
 
 The project currently focuses on building the technical foundation of a digital top-up platform.
 
-The proposed business model separates two important external services:
+The proposed business model separates two external services:
 
 - **Payment Gateway:** Handles customer payments through Midtrans.
 - **Game Top-Up Provider:** Handles game product fulfillment through Digiflazz.
@@ -160,7 +191,7 @@ Commercial operations, supplier partnerships, automated fulfillment, and product
 - [ ] Public HTTPS webhook integration testing.
 - [ ] Complete end-to-end payment flow verification.
 
-### Not Yet Available
+### Planned / Not Yet Available
 
 - [ ] WhatsApp password recovery.
 - [ ] Apple ID authentication.
@@ -274,7 +305,7 @@ flowchart TB
     DF -.->|"Future Transaction Response"| API
 ```
 
-**Note:** Solid connections represent existing application integrations or components. Dashed connections represent proposed future integrations.
+**Architecture Note:** Solid connections represent existing application integrations or components. Dashed connections represent proposed future integrations.
 
 ### Main Components
 
@@ -311,7 +342,7 @@ flowchart TB
 
 - Google account authentication.
 - OAuth authorization and consent.
-- Secure authentication flow through Supabase Auth.
+- Authentication flow through Supabase Auth.
 - Redirect handling through the TOPUPKU authentication callback.
 
 **Midtrans**
@@ -503,8 +534,6 @@ Both integrations are part of the future technical roadmap. Automated payment-to
 
 ### 1. Proposed End-to-End Transaction Flow
 
-The following diagram illustrates the planned transaction lifecycle, from product selection to successful game credit delivery.
-
 ```mermaid
 flowchart LR
     A([Customer]) --> B["Select Game"]
@@ -614,26 +643,26 @@ Example transaction lifecycle:
 
 ```text
 ORDER CREATED
-      |
-      v
+     |
+     v
 PENDING PAYMENT
-      |
-      v
+     |
+     v
 PAYMENT VERIFIED
-      |
-      v
+     |
+     v
 PAYMENT PAID
-      |
-      v
+     |
+     v
 FULFILLMENT QUEUED
-      |
-      v
+     |
+     v
 DIGIFLAZZ PROCESSING
-      |
-      v
+     |
+     v
 FULFILLMENT SUCCESS
-      |
-      v
+     |
+     v
 ORDER COMPLETED
 ```
 
@@ -955,7 +984,7 @@ TOPUPKU is currently in a temporary development hiatus.
 
 This decision reflects the project's current development limitations and the need to prioritize professional stability.
 
-The developer is focusing on securing employment in Jakarta, prioritizing sustainable career opportunities, clear employment continuation prospects, and long-term stability over uncertain short-term contracts.
+The developer is focusing on securing sustainable employment and building a stable professional foundation before committing to further substantial development.
 
 Further TOPUPKU development will be considered when sufficient time, resources, and professional circumstances allow.
 
@@ -963,9 +992,7 @@ During this period, the project may remain in a knowledge-gathering and technica
 
 The current source code, implementation progress, and documentation remain preserved in this GitHub repository.
 
-**Project status: Temporarily Paused.**
-
-**Development checkpoint: November 22, 2026.**
+**Project Status: Temporarily Paused.**
 
 ---
 
